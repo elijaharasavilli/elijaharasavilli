@@ -51,3 +51,5 @@ I found a bug in Hugging Face's **smolagents**. When an OpenAI account ran out o
 - Every project here runs on free servers or my own laptop.
 
 <sub>The building is real 3D, made in Blender with Python. The towers on floor 5 are each state's real rice harvest for 2024/25.</sub>
+
+
